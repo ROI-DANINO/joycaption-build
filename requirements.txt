@@ -1,0 +1,10 @@
+runpod
+torch
+torchvision
+transformers
+pillow
+accelerate
+bitsandbytes
+scipy
+sentencepiece
+git+https://github.com/huggingface/peft.git
